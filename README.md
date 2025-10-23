@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sales & Inventory Management System
 
 A comprehensive web-based sales and inventory management solution built with HTML, CSS, and JavaScript. Features real-time inventory tracking, point-of-sale billing, and detailed analytics dashboard.
